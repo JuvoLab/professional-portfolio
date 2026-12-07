@@ -187,12 +187,6 @@ window.portfolio = {
       ]
     }
   ],
-  "ongoing": {
-    "title": "Visceral fat & regional body composition",
-    "status": "Ongoing manuscript development",
-    "description": "Retrospective body-composition research examining visceral adipose tissue, age, and regional fat distribution. Current work focuses on transparent methods, data quality, model evaluation, and scientific review.",
-    "note": "Manuscript under development. Findings and research documents are not yet available for public dissemination."
-  },
   "achievements": [
     "NCAA Division I athlete",
     "Scholastic All-American · 2022",
@@ -203,5 +197,33 @@ window.portfolio = {
     "taekwondo": "Junior black belt in Taekwondo.",
     "video": "https://www.youtube.com/watch?v=wt176hEl_lQ",
     "videoLabel": "Watch my RugbyPass profile · 2:07"
-  }
+  },
+  "appliedProjects": [
+    {
+      "id": "workplace-movement",
+      "title": "Workplace Movement and Cognitive Performance in Desk-Based Adults",
+      "role": "Performance Researcher",
+      "dates": "November 2026 – December 2026",
+      "authors": "Jeff Mutuku and Mark Mutuku",
+      "status": "Working-draft manuscript · Evidence review",
+      "context": "Independent research · Proposed workplace evaluation is hypothetical",
+      "question": "Do repeated workplace movement or sitting-interruption programs improve attention or executive function in desk-based adults, and what do sit–stand desks add to a behavioral sitting-reduction program?",
+      "methods": "Randomized workplace programs lasting at least two weeks were reviewed using PubMed and CENTRAL, with supplemental searches and citation checks. Published aggregate results were extracted and appraised for risk of bias. Cognitive outcomes were kept separate from sitting time, engagement, and workplace productivity; no participants were recruited for this review.",
+      "analysis": "Cognitive findings were synthesized by intervention, comparison, outcome, and assessment timing. An exploratory synthesis compared two desk add-on trials with device-measured sitting at 12 months. Aggregate calculations in R examined pooled estimates, uncertainty, and illustrative cost scenarios under different assumptions about retention of benefit.",
+      "findings": "Sit–stand desks added to behavioral programs reduced sitting in both comparable 12-month trials. Evidence for lasting improvements in attention, executive function, or productivity was insufficient. A small positive short-break trial was at high risk of bias, while longer programs showed no consistent cognitive advantage. The size of the average desk benefit remained uncertain in the two-trial sensitivity analysis.",
+      "application": "The evidence informed a prompts-first decision: evaluate a voluntary, team-supported sitting-reduction program using existing reminder tools before purchasing desks. Consider sit–stand desks for a targeted group when additional sitting reduction, acceptability, and local cost justify them. A hypothetical eight-week evaluation would track sitting, repeated engagement, disruption, and cost, with cognitive and work outcomes assessed separately. No workplace pilot or vendor selection was conducted.",
+      "limitations": "The review used two primary databases and single-reviewer selection and appraisal. Differences in cognitive tests and program design, incomplete follow-up in several trials, and only two comparable desk trials limit certainty. The manuscript is a working draft.",
+      "contribution": "Performance Researcher and co-author with Mark Mutuku. The project connects evidence appraisal, quantitative synthesis, visual communication, and practical workplace decision-making.",
+      "competencies": "Critical appraisal, research synthesis, interpretation of uncertainty, evidence visualization, and translating research into feasible program and measurement decisions.",
+      "link": "workplace-movement-visual-evidence-summary.pdf",
+      "linkText": "View visual evidence summary (PDF)",
+      "resources": [
+        {
+          "label": "Request full manuscript · Jffmutuku@gmail.com",
+          "url": "mailto:Jffmutuku@gmail.com?subject=Request%3A%20Workplace%20Movement%20and%20Cognitive%20Performance%20manuscript"
+        }
+      ],
+      "source": "Jeff Mutuku and Mark Mutuku · Independent researchers · November–December 2026. Full working manuscript available upon request. Proposed workplace evaluation is hypothetical."
+    }
+  ]
 };
