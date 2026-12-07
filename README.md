@@ -25,9 +25,7 @@ The website includes narrative case studies, research presentation images, and a
 4. Check desktop and mobile, open each case study, test keyboard navigation, external links and resume printing.
 5. Commit changes to `main`. GitHub Pages publishes from the repository root.
 
-The web resume is available at `resume.html`. Both Download PDF and Open PDF / Print use `Jeff-Mutuku-Resume.pdf`, an unchanged copy of the owner's original `JeffMutuku_Resume.pdf` from the Career folder. The PDF viewer provides printing and Save as PDF with the original document layout. The web overview is maintained separately and may contain newer owner-confirmed information than the original PDF.
-
-To replace the downloadable resume, upload your chosen PDF under the same filename, then update the PDF `?v=` version in both resume action links. The portfolio does not regenerate or automatically modify the original PDF. Earlier PDF generation helpers are not part of the current publishing workflow.
+The web resume remains available at `resume.html`. Its Request PDF / print copy button opens a prefilled email addressed to Jffmutuku@gmail.com. The visitor sends the request from their own email app; the site does not automatically send messages or fulfill requests. Keep the original PDF in the Career folder and supply it manually by email. Do not include the resume PDF in future site uploads. Earlier PDF generation helpers are not part of the publishing workflow.
 
 Education dates reflect the owner's November 8, 2026 correction: undergraduate Fall 2019–December 2022; master's May 2024–August 2026. Degree titles, roles and listed credentials are based on the supplied resume. Credential validity and detailed contribution records can be updated as supporting material becomes available.
 
@@ -51,3 +49,8 @@ The homepage includes owner-confirmed achievements: NCAA Division I athlete, Sch
 ## Football analytics feature
 
 Premier League Performance Intelligence is featured in research, applied analytics and the web resume. [Open the live dashboard](https://juvolab-premier-league.streamlit.app/). The main project action and preview link open the dashboard; the adjacent case study explains the question, methods, findings and practical application. Positioning emphasizes performance interpretation, trend analysis and communication for review rather than software engineering. Python and SQL remain supporting methods. Maintain text in content.js and the feature in index.html. The original PDF resume is unchanged. The preview includes StatsBomb source attribution; no raw event dataset or database is distributed here.
+
+
+## Workplace movement project
+
+The Projects section includes Workplace Movement and Cognitive Performance in Desk-Based Adults by Jeff Mutuku and Mark Mutuku (November–December 2026). Its case study describes a systematic evidence review with an exploratory sitting-time meta-analysis, a working-draft manuscript, and a hypothetical workplace evaluation. The project button opens the case study; only that case study links the branded Visual Evidence Summary. The full manuscript is available upon email request. Maintain its content in `appliedProjects` in content.js.

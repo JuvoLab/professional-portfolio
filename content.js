@@ -58,6 +58,10 @@ window.portfolio = {
     {
       "title": "Reporting tools",
       "items": "Excel, Power BI, Streamlit, Git/GitHub and Vercel"
+    },
+    {
+      "title": "AI-assisted research & workflows",
+      "items": "AI agents, AI-assisted research and reporting workflows, plugin and tool integration, and custom skill creation."
     }
   ],
   "credentials": [
@@ -205,17 +209,17 @@ window.portfolio = {
       "role": "Performance Researcher",
       "dates": "November 2026 – December 2026",
       "authors": "Jeff Mutuku and Mark Mutuku",
-      "status": "Working-draft manuscript · Evidence review",
+      "status": "Working-draft manuscript · Systematic evidence review",
       "context": "Independent research · Proposed workplace evaluation is hypothetical",
       "question": "Do repeated workplace movement or sitting-interruption programs improve attention or executive function in desk-based adults, and what do sit–stand desks add to a behavioral sitting-reduction program?",
-      "methods": "Randomized workplace programs lasting at least two weeks were reviewed using PubMed and CENTRAL, with supplemental searches and citation checks. Published aggregate results were extracted and appraised for risk of bias. Cognitive outcomes were kept separate from sitting time, engagement, and workplace productivity; no participants were recruited for this review.",
-      "analysis": "Cognitive findings were synthesized by intervention, comparison, outcome, and assessment timing. An exploratory synthesis compared two desk add-on trials with device-measured sitting at 12 months. Aggregate calculations in R examined pooled estimates, uncertainty, and illustrative cost scenarios under different assumptions about retention of benefit.",
+      "methods": "A systematic evidence review with an exploratory sitting-time meta-analysis. PubMed and CENTRAL searches, supplemental searches, and citation checks identified randomized workplace programs lasting at least two weeks. Published aggregate results were extracted, with RoB 2 and GRADE principles informing risk-of-bias and certainty appraisal. R supported the sitting-time synthesis and cost scenarios. Sitting, cognition, engagement, and productivity were treated as distinct outcomes.",
+      "analysis": "Cognitive findings were synthesized by intervention, comparison, outcome, and assessment timing. An exploratory sitting-time meta-analysis compared two desk add-on trials with device-measured sitting at 12 months. Aggregate calculations in R examined pooled estimates, uncertainty, and illustrative cost scenarios under different assumptions about retention of benefit.",
       "findings": "Sit–stand desks added to behavioral programs reduced sitting in both comparable 12-month trials. Evidence for lasting improvements in attention, executive function, or productivity was insufficient. A small positive short-break trial was at high risk of bias, while longer programs showed no consistent cognitive advantage. The size of the average desk benefit remained uncertain in the two-trial sensitivity analysis.",
-      "application": "The evidence informed a prompts-first decision: evaluate a voluntary, team-supported sitting-reduction program using existing reminder tools before purchasing desks. Consider sit–stand desks for a targeted group when additional sitting reduction, acceptability, and local cost justify them. A hypothetical eight-week evaluation would track sitting, repeated engagement, disruption, and cost, with cognitive and work outcomes assessed separately. No workplace pilot or vendor selection was conducted.",
+      "application": "The review translates research into a practical corporate wellness decision: start with a voluntary movement-prompt program using existing tools, then consider sit–stand desks where additional sitting reduction, acceptability, and local cost justify them. A hypothetical eight-week evaluation would measure sitting, repeat engagement, disruption, and cost, alongside a prespecified cognitive measure and a separate, suitable work-performance or productivity measure. This provides a framework for testing value in context; no workplace pilot, productivity gain, or return on investment is claimed.",
       "limitations": "The review used two primary databases and single-reviewer selection and appraisal. Differences in cognitive tests and program design, incomplete follow-up in several trials, and only two comparable desk trials limit certainty. The manuscript is a working draft.",
-      "contribution": "Performance Researcher and co-author with Mark Mutuku. The project connects evidence appraisal, quantitative synthesis, visual communication, and practical workplace decision-making.",
-      "competencies": "Critical appraisal, research synthesis, interpretation of uncertainty, evidence visualization, and translating research into feasible program and measurement decisions.",
-      "link": "workplace-movement-visual-evidence-summary.pdf",
+      "contribution": "Performance Researcher and co-author with Mark Mutuku. Connected evidence appraisal, quantitative synthesis, and visual communication to a practical framework for corporate wellness and performance decisions.",
+      "competencies": "Systematic evidence review, risk-of-bias appraisal, exploratory meta-analysis in R, uncertainty interpretation, evidence visualization, and corporate wellness evaluation. The work connects scientific findings with decisions about program design, cognitive performance, productivity measurement, and equipment investment.",
+      "link": "workplace-movement-visual-evidence-summary.pdf?v=20261207-r2",
       "linkText": "View visual evidence summary (PDF)",
       "resources": [
         {
