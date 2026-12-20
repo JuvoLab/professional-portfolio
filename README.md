@@ -13,7 +13,7 @@ Buildless HTML/CSS/JavaScript. No framework, package installation, backend, secr
 - **PAP & sprint swimming:** collaborative research with 12 NCAA Division I swimmers, supported by an independently developed interactive dashboard. [Swimming dashboard](https://portfolio-site-two-rho-96.vercel.app/).
 - **Seasonal heart-rate recovery:** in-season and off-season recovery-kinetics research in 11 collegiate swimmers; presented at the University Research Colloquium, April 2026.
 - **BFR walking:** a four-week randomized study in 20 sedentary adults examining functional walking capacity and cardiometabolic markers; presented at the University Research Colloquium, April 2025.
-- **Premier League Performance Intelligence:** independent historical football analytics using Python, SQL / SQLite, Plotly, and Streamlit. [Project repository](https://github.com/JuvoLab/premier-league-performance-intelligence).
+- **Premier League Performance Analysis:** independent historical football analytics using Python, SQL / SQLite, Plotly, and Streamlit. [Project repository](https://github.com/JuvoLab/premier-league-performance-intelligence).
 
 The website includes narrative case studies, research presentation images, and a football dashboard preview. It includes no participant-level data. Restricted Wellth DEXA findings, reports, databases and employer-owned source code are excluded. No open-source license is asserted over coauthored research artifacts.
 
@@ -48,9 +48,10 @@ The homepage includes owner-confirmed achievements: NCAA Division I athlete, Sch
 
 ## Football analytics feature
 
-Premier League Performance Intelligence is featured in research, applied analytics and the web resume. [Open the live dashboard](https://juvolab-premier-league.streamlit.app/). The main project action and preview link open the dashboard; the adjacent case study explains the question, methods, findings and practical application. Positioning emphasizes performance interpretation, trend analysis and communication for review rather than software engineering. Python and SQL remain supporting methods. Maintain text in content.js and the feature in index.html. The original PDF resume is unchanged. The preview includes StatsBomb source attribution; no raw event dataset or database is distributed here.
+Premier League Performance Analysis is featured in research, applied analytics and the web resume. [Open the live dashboard](https://juvolab-premier-league.streamlit.app/). The main project action and preview link open the dashboard; the adjacent case study explains the question, methods, findings and practical application. Positioning emphasizes performance interpretation, trend analysis and communication for review rather than software engineering. Python and SQL remain supporting methods. Maintain text in content.js and the feature in index.html. The original PDF resume is unchanged. The preview includes StatsBomb source attribution; no raw event dataset or database is distributed here.
 
 
 ## Workplace movement project
 
 The Projects section includes Workplace Movement and Cognitive Performance in Desk-Based Adults by Jeff Mutuku and Mark Mutuku (November–December 2026). Its case study describes a systematic evidence review with an exploratory sitting-time meta-analysis, a working-draft manuscript, and a hypothetical workplace evaluation. The project button opens the case study; only that case study links the branded Visual Evidence Summary. The full manuscript is available upon email request. Maintain its content in `appliedProjects` in content.js.
+

@@ -73,41 +73,8 @@ window.portfolio = {
   "professionalDevelopment": "NSCA member · CPSS exam candidate (2026)",
   "projects": [
     {
-      "id": "soccer",
-      "number": "01",
-      "category": "Applied football performance research",
-      "title": "Premier League Performance Intelligence",
-      "short": "Turning match results and chance-quality data into clear team comparisons, season trends, and practical questions for performance review.",
-      "status": "Live dashboard · Completed analysis",
-      "tags": [
-        "Performance interpretation",
-        "Season trends",
-        "Interactive reporting"
-      ],
-      "question": "How closely do team results align with the quality of chances created and conceded, and how does that gap evolve within a season?",
-      "methods": "The study examined 380 matches across 20 clubs in the 2015/16 Premier League using StatsBomb Open Data. Points, goals, and expected goals (xG, a measure of shot quality) were compared at team and season level. Python and SQL supported data preparation, while Plotly and Streamlit supported visual exploration.",
-      "analysis": "Compare actual goal difference with expected-goal difference to identify where results and chance quality diverge. Review rolling trends, cumulative gaps, and first- versus second-half season profiles to distinguish a season total from the pattern behind it.",
-      "findings": "Across 20 teams, points and expected-goal difference had a descriptive correlation of r = 0.8989. Crystal Palace’s gap between actual and expected-goal difference changed from +12.34 after 19 appearances to −1.58 after 38. That shift illustrates why a strong early results profile should be reviewed alongside the chances a team creates and concedes.",
-      "limitations": "One historical season from one provider. Shared fixtures, schedule, game state, and dependent observations constrain interpretation. The goal-difference residual does not separate finishing, goalkeeping, and chance. Findings are descriptive and apply to the 2015/16 season.",
-      "contribution": "Developed the research question, evaluated the data source, compared team and seasonal performance profiles, and translated the analysis into an interactive dashboard and case study under JuvoLab. The emphasis is on explaining what the data means and making it useful for performance review.",
-      "competencies": "Applied match analysis, interpretation of expected-goal metrics, data quality assessment, trend analysis, evidence-based questioning, and visual communication. The project extends my physiological assessment background into football performance analysis and the communication of practical insights.",
-      "link": "https://juvolab-premier-league.streamlit.app/",
-      "linkText": "Open live dashboard",
-      "resources": [],
-      "preview": "soccer-performance-preview.png",
-      "source": "Premier League Performance Intelligence · JuvoLab. Data: StatsBomb Open Data. Independent noncommercial research; no affiliation or endorsement.",
-      "role": "Independent performance research project · JuvoLab",
-      "dates": "November 2026",
-      "context": "Historical football analysis · Live interactive dashboard",
-      "resumeBullets": [
-        "Compared results with chance quality across 380 matches to explain team performance patterns and changes over a season.",
-        "Created an interactive dashboard that turns analysis into accessible comparisons and focused questions for performance review."
-      ],
-      "application": "Use the dashboard to frame a performance conversation: Are results supported by chance quality? Is a gap sustained or changing? Which periods deserve closer match review? These comparisons help prioritize questions for analysts and coaches; identifying causes still requires match footage and team context."
-    },
-    {
       "id": "pap",
-      "number": "02",
+      "number": "01",
       "category": "Performance research",
       "title": "Warm-up strategies & sprint swimming",
       "short": "Exploring acute responses to upper-body, lower-body, and combined conditioning activities in collegiate swimmers.",
@@ -136,7 +103,7 @@ window.portfolio = {
     },
     {
       "id": "hrr",
-      "number": "03",
+      "number": "02",
       "category": "Exercise physiology",
       "title": "Seasonal heart-rate recovery",
       "short": "Comparing post-exercise recovery kinetics in Division I swimmers during in-season and off-season testing.",
@@ -164,7 +131,7 @@ window.portfolio = {
     },
     {
       "id": "bfr",
-      "number": "04",
+      "number": "03",
       "category": "Collaborative research",
       "title": "BFR walking & cardiometabolic markers",
       "short": "A four-week study of low-frequency blood-flow-restriction walking in overweight and obese adults.",
@@ -203,6 +170,39 @@ window.portfolio = {
     "videoLabel": "Watch my RugbyPass profile · 2:07"
   },
   "appliedProjects": [
+    {
+      "id": "soccer",
+      "number": "01",
+      "category": "Football performance analytics project",
+      "title": "Premier League Performance Analysis",
+      "short": "Turning match results and chance-quality data into clear team comparisons, season trends, and practical questions for performance review.",
+      "status": "Live dashboard · Completed analysis",
+      "tags": [
+        "Performance interpretation",
+        "Season trends",
+        "Interactive reporting"
+      ],
+      "question": "How closely do team results align with the quality of chances created and conceded, and how does that gap evolve within a season?",
+      "methods": "The study examined 380 matches across 20 clubs in the 2015/16 Premier League using StatsBomb Open Data. Points, goals, and expected goals (xG, a measure of shot quality) were compared at team and season level. Python and SQL supported data preparation, while Plotly and Streamlit supported visual exploration.",
+      "analysis": "Compare actual goal difference with expected-goal difference to identify where results and chance quality diverge. Review rolling trends, cumulative gaps, and first- versus second-half season profiles to distinguish a season total from the pattern behind it.",
+      "findings": "Across 20 teams, points and expected-goal difference had a descriptive correlation of r = 0.8989. Crystal Palace’s gap between actual and expected-goal difference changed from +12.34 after 19 appearances to −1.58 after 38. That shift illustrates why a strong early results profile should be reviewed alongside the chances a team creates and concedes.",
+      "limitations": "One historical season from one provider. Shared fixtures, schedule, game state, and dependent observations constrain interpretation. The goal-difference residual does not separate finishing, goalkeeping, and chance. Findings are descriptive and apply to the 2015/16 season.",
+      "contribution": "Developed the analytical question, evaluated the data source, compared team and seasonal performance profiles, and translated the analysis into an interactive dashboard and case study under JuvoLab. The emphasis is on explaining what the data means and making it useful for performance review.",
+      "competencies": "Applied match analysis, interpretation of expected-goal metrics, data quality assessment, trend analysis, evidence-based questioning, and visual communication. The project extends my physiological assessment background into football performance analysis and the communication of practical insights.",
+      "link": "https://juvolab-premier-league.streamlit.app/",
+      "linkText": "Open live dashboard",
+      "resources": [],
+      "preview": "soccer-performance-preview.png",
+      "source": "Premier League Performance Analysis · JuvoLab. Data: StatsBomb Open Data. Independent noncommercial project; no affiliation or endorsement.",
+      "role": "Independent performance analytics project · JuvoLab",
+      "dates": "November 2026",
+      "context": "Historical football analysis · Live interactive dashboard",
+      "resumeBullets": [
+        "Compared results with chance quality across 380 matches to explain team performance patterns and changes over a season.",
+        "Created an interactive dashboard that turns analysis into accessible comparisons and focused questions for performance review."
+      ],
+      "application": "Use the dashboard to frame a performance conversation: Are results supported by chance quality? Is a gap sustained or changing? Which periods deserve closer match review? These comparisons help prioritize questions for analysts and coaches; identifying causes still requires match footage and team context."
+    },
     {
       "id": "workplace-movement",
       "title": "Workplace Movement and Cognitive Performance in Desk-Based Adults",
