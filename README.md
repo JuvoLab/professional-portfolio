@@ -48,10 +48,18 @@ The homepage includes owner-confirmed achievements: NCAA Division I athlete, Sch
 
 ## Football analytics feature
 
-Premier League Performance Analysis is featured in research, applied analytics and the web resume. [Open the live dashboard](https://juvolab-premier-league.streamlit.app/). The main project action and preview link open the dashboard; the adjacent case study explains the question, methods, findings and practical application. Positioning emphasizes performance interpretation, trend analysis and communication for review rather than software engineering. Python and SQL remain supporting methods. Maintain text in content.js and the feature in index.html. The original PDF resume is unchanged. The preview includes StatsBomb source attribution; no raw event dataset or database is distributed here.
+Premier League Performance Analysis is featured in research, applied analytics and the web resume. [Open the live dashboard](https://juvolab.github.io/professional-portfolio/premier-league/). The main project action and preview link open the dashboard; the adjacent case study explains the question, methods, findings and practical application. Positioning emphasizes performance interpretation, trend analysis and communication for review rather than software engineering. Python and SQL remain supporting methods. Maintain text in content.js and the feature in index.html. The original PDF resume is unchanged. The preview includes StatsBomb source attribution; no raw event dataset or database is distributed here.
 
 
 ## Workplace movement project
 
 The Projects section includes Workplace Movement and Cognitive Performance in Desk-Based Adults by Jeff Mutuku and Mark Mutuku (November–December 2026). Its case study describes a systematic evidence review with an exploratory sitting-time meta-analysis, a working-draft manuscript, and a hypothetical workplace evaluation. The project button opens the case study; only that case study links the branded Visual Evidence Summary. The full manuscript is available upon email request. Maintain its content in `appliedProjects` in content.js.
 
+
+
+## Browser dashboard
+The primary football dashboard is `premier-league/index.html`, a static GitHub Pages application. It preserves team and comparison selection, appearance cutoff (5–38), rolling windows (3–10), Plotly hover/zoom/legend controls, sortable league table and CSV output, original Python bootstrap intervals, and attributed player profiles. `analysis.json` contains analytical aggregations and chart series, not raw events, match IDs, source caches or databases. Noncommercial use and source attribution remain required.
+
+Build analytical outputs with `portfolio-tools/build_browser_dashboard.py` from the local workspace using the original project environment and verified database. No browser runtime data build or external plotting CDN is needed. Update the HTML/CSS/JS in `premier-league/` for presentation changes. Keep the bundled Plotly license notice intact. Rebuild summaries when source analysis changes; verify against the Python reference before publishing.
+
+Validation: all 34 appearance cutoffs were built using the original Python aggregation (680 team-prefix summaries). Full-season goals total 1,026; Leicester City has 81 points. Browser checks cover Crystal Palace's 19-appearance gap of +12.34, full-season gap of −1.58, trend and comparison views, and attributed player profiles. Bootstrap intervals retain 5,000 resamples and seed 2026; they do not establish causality or predictive accuracy.

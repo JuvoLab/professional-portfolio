@@ -183,13 +183,13 @@ window.portfolio = {
         "Interactive reporting"
       ],
       "question": "How closely do team results align with the quality of chances created and conceded, and how does that gap evolve within a season?",
-      "methods": "The study examined 380 matches across 20 clubs in the 2015/16 Premier League using StatsBomb Open Data. Points, goals, and expected goals (xG, a measure of shot quality) were compared at team and season level. Python and SQL supported data preparation, while Plotly and Streamlit supported visual exploration.",
+      "methods": "The study examined 380 matches across 20 clubs in the 2015/16 Premier League using StatsBomb Open Data. Points, goals, and expected goals (xG, a measure of shot quality) were compared at team and season level. Python and SQL supported data preparation, while Plotly supports interactive visual exploration. A browser-based version preserves the analytical outputs and runs directly on GitHub Pages.",
       "analysis": "Compare actual goal difference with expected-goal difference to identify where results and chance quality diverge. Review rolling trends, cumulative gaps, and first- versus second-half season profiles to distinguish a season total from the pattern behind it.",
       "findings": "Across 20 teams, points and expected-goal difference had a descriptive correlation of r = 0.8989. Crystal Palace’s gap between actual and expected-goal difference changed from +12.34 after 19 appearances to −1.58 after 38. That shift illustrates why a strong early results profile should be reviewed alongside the chances a team creates and concedes.",
       "limitations": "One historical season from one provider. Shared fixtures, schedule, game state, and dependent observations constrain interpretation. The goal-difference residual does not separate finishing, goalkeeping, and chance. Findings are descriptive and apply to the 2015/16 season.",
-      "contribution": "Developed the analytical question, evaluated the data source, compared team and seasonal performance profiles, and translated the analysis into an interactive dashboard and case study under JuvoLab. The emphasis is on explaining what the data means and making it useful for performance review.",
+      "contribution": "Developed the analytical question, evaluated the data source, compared team and seasonal performance profiles, and translated the analysis into an interactive dashboard and case study under JuvoLab. Verified browser outputs against the Python analysis, including 680 team-prefix summaries, and retained the original uncertainty estimates. The emphasis is on explaining what the data means and making it useful for performance review.",
       "competencies": "Applied match analysis, interpretation of expected-goal metrics, data quality assessment, trend analysis, evidence-based questioning, and visual communication. The project extends my physiological assessment background into football performance analysis and the communication of practical insights.",
-      "link": "https://juvolab-premier-league.streamlit.app/",
+      "link": "https://juvolab.github.io/professional-portfolio/premier-league/",
       "linkText": "Open live dashboard",
       "resources": [],
       "preview": "soccer-performance-preview.png",
@@ -231,3 +231,5 @@ window.portfolio = {
     }
   ]
 };
+
+
